@@ -26,9 +26,6 @@ This assistant can perform basic tasks like telling the time, opening websites, 
 
 ---
 
-## 🚀 Installation & Usage
 
-### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/your-username/voice-assistant.git
-cd voice-assistant
+
+
